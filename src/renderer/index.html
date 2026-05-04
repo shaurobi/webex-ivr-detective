@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy"
+        content="
+          default-src 'self';
+          script-src 'self' blob:;
+          worker-src blob:;
+          style-src 'self' 'unsafe-inline';
+          connect-src * ws: wss:;
+          media-src * mediastream: blob:;
+        " />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Webex IVR Agent</title>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Webex IVR Agent</h1>
+      <p class="subtitle">MCP server: <code>http://localhost:3282/sse</code></p>
+    </header>
+
+    <main>
+      <section id="status-section">
+        <h2>Line Status</h2>
+        <div id="status-badge" class="badge idle">Idle</div>
+        <p id="status-message">Waiting for status…</p>
+        <button id="btn-register" type="button">Re-register Line</button>
+      </section>
+
+      <section id="transcript-section">
+        <h2>Live Transcript</h2>
+        <pre id="transcript"></pre>
+      </section>
+
+      <section id="log-section">
+        <h2>Event Log</h2>
+        <ul id="event-log"></ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

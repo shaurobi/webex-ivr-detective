@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment / secrets — never commit these
+.env
+*.env.local
+
+# Logs
+*.log
+renderer.log
+debug-audio/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Source maps
+*.js.map
+*.d.ts.map
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Generated IVR reports (contain PII / phone data — commit intentionally if wanted)
+IVR_Report_*.md

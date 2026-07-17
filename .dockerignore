@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.env
+*.env.local
+*.log
+renderer.log
+debug-audio
+IVR_Report_*.md
+.vscode
+.idea
+.DS_Store

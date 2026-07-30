@@ -9,7 +9,11 @@
     "build:renderer": "webpack --config webpack.renderer.config.js",
     "build": "npm run build:main && npm run build:preload && npm run build:renderer",
     "start": "npm run build && electron dist/main/main.js",
-    "dev": "concurrently \"tsc -p tsconfig.main.json --watch\" \"tsc -p tsconfig.preload.json --watch\" \"webpack --config webpack.renderer.config.js --watch\" \"wait-on dist/main/main.js dist/preload/preload.js dist/renderer/index.html && electron dist/main/main.js\""
+    "dev": "concurrently \"tsc -p tsconfig.main.json --watch\" \"tsc -p tsconfig.preload.json --watch\" \"webpack --config webpack.renderer.config.js --watch\" \"wait-on dist/main/main.js dist/preload/preload.js dist/renderer/index.html && electron dist/main/main.js\"",
+    "build:headless-host": "tsc -p tsconfig.headless.json",
+    "build:headless-renderer": "webpack --config webpack.headless.config.js",
+    "build:headless": "npm run build:headless-host && npm run build:headless-renderer",
+    "start:headless": "node dist/headless/host.js"
   },
   "dependencies": {
     "@webex/calling": "^3.0.0",
@@ -17,6 +21,7 @@
     "events": "^3.3.0",
     "express": "^4.19.2",
     "openai": "^4.52.0",
+    "playwright": "1.49.0",
     "process": "^0.11.10",
     "stream-browserify": "^3.0.0",
     "querystring-es3": "^0.2.1",

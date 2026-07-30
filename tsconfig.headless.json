@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist/headless",
+    "rootDir": "src/headless",
+    "module": "commonjs",
+    "target": "ES2020",
+    "declaration": false,
+    "declarationMap": false
+  },
+  "include": ["src/headless/**/*"]
+}

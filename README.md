@@ -2,6 +2,10 @@
 
 An Electron application that lets Claude autonomously explore and audit Interactive Voice Response (IVR) phone systems. It makes real PSTN calls via the Webex Calling SDK, transcribes the audio in real time using OpenAI Whisper, and exposes a set of MCP tools so Claude can navigate menus, record what it hears, and produce a structured map of the entire IVR tree.
 
+> **Running unattended / in Docker?** See [HEADLESS.md](HEADLESS.md) for the
+> headless variant, which swaps Electron for Playwright-driven headless Chromium
+> while keeping the Webex SDK and audio pipeline unchanged.
+
 ## How it works
 
 ```
